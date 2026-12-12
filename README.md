@@ -13,7 +13,7 @@ Atuo como desenvolvedor Python com foco em **coleta de dados, automações e int
 
 - 🎓 **Graduado em Processos Gerenciais**  
 - 🎓 **Graduado em Análise e Desenvolvimento de Sistemas**  
-- 📘 **Pós-graduando em Arquitetura de Software, Ciência de Dados e Cybersecurity​** *(em andamento)*
+- 📘 **Graduado em Arquitetura de Software, Ciência de Dados e Cybersecurity​** *(em andamento)*
 
 
 ## 🏆 Participações & Conquistas
